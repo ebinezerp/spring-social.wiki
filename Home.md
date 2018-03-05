@@ -2,7 +2,7 @@
 # Spring Social Example Project
 
 
-####Objective
+#### Objective
 
 
 *   To provide simple spring-social project
@@ -11,10 +11,10 @@
 
 ------------------------------------------------------------
 
-####Introduction
+#### Introduction
 
 
-#####1.  Creating Simple Spring boot Web Application
+##### 1.  Creating Simple Spring boot Web Application
 
    
 *   There are number of ways to create spring boot application, here I am going with eclipse to create project 
